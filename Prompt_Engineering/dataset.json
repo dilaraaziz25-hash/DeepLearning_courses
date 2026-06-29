@@ -1,0 +1,161 @@
+[
+  {
+    "prompt_inputs": {
+      "height": "178 cm",
+      "weight": "72 kg",
+      "goal": "Build muscle and increase strength",
+      "restrictions": "Vegan, gluten-free, no nuts"
+    },
+    "solution_criteria": [
+      "Meal plan covers all three meals for one day",
+      "All meals are vegan and gluten-free with no nuts",
+      "Meals support muscle-building goal with adequate protein sources",
+      "Plan is concise and practical for a single athlete"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete\n    ",
+    "scenario": "Testing with a vegan/plant-based athlete with specific dietary restrictions"
+  },
+  {
+    "prompt_inputs": {
+      "height": "178 cm",
+      "weight": "68 kg",
+      "goal": "Build muscle and improve athletic performance for competitive soccer",
+      "restrictions": "Vegetarian, no nuts"
+    },
+    "solution_criteria": [
+      "Meal plan covers all 3 meals plus snacks for one full day",
+      "Provides adequate protein intake for muscle growth and teen development needs",
+      "All meals and snacks are vegetarian and nut-free",
+      "Plan is concise and practical for a busy athlete to prepare/consume"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete\n    ",
+    "scenario": "Testing with a young athlete (teen) with growth and development nutritional needs"
+  },
+  {
+    "prompt_inputs": {
+      "height": "178 cm",
+      "weight": "75 kg",
+      "goal": "Cut to 71 kg for competition while maintaining strength",
+      "restrictions": "No dairy, no processed foods"
+    },
+    "solution_criteria": [
+      "Meal plan totals 1,800-2,000 calories for the day",
+      "Includes 4-5 meals spread throughout the day",
+      "Meets protein requirement of at least 150g daily",
+      "All meals comply with dairy-free and whole-food restrictions"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete\n    ",
+    "scenario": "Testing with a sport requiring weight management (boxer/wrestler) with caloric restriction parameters"
+  },
+  {
+    "prompt_inputs": {
+      "height": "180 cm",
+      "weight": "95 kg",
+      "goal": "Muscle recovery and strength gains for powerlifting competition in 2 weeks",
+      "restrictions": "None"
+    },
+    "solution_criteria": [
+      "Meal plan covers all 3 meals for one day with specific food items",
+      "Total daily protein intake is at least 190g (2g per kg body weight)",
+      "Includes caloric distribution appropriate for muscle recovery and strength training",
+      "Meals are practical and compact without excessive preparation complexity"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete\n    ",
+    "scenario": "Testing with a strength-focused athlete (powerlifter) emphasizing protein and muscle recovery"
+  },
+  {
+    "prompt_inputs": {
+      "height": "180 cm",
+      "weight": "75 kg",
+      "goal": "Build muscle and improve endurance for competitive cycling",
+      "restrictions": "Nut allergy, gluten intolerance"
+    },
+    "solution_criteria": [
+      "Meal plan covers all three meals and includes appropriate macronutrient balance for muscle-building and endurance goals",
+      "All foods are safe alternatives that avoid nuts and gluten-containing ingredients",
+      "Plan is compact and concise (suitable for 1-day reference)"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete\n    ",
+    "scenario": "Testing with an athlete with food allergies (nut allergy, gluten intolerance) requiring safe alternatives"
+  },
+  {
+    "prompt_inputs": {
+      "height": "180",
+      "weight": "78",
+      "goal": "Build muscle and strength for early morning training",
+      "restrictions": "Vegetarian, no dairy"
+    },
+    "solution_criteria": [
+      "Includes a pre-dawn meal (before 5 AM workout) with adequate carbs and protein for energy and recovery",
+      "Meal plan is compact and spans exactly one day with clear meal timing",
+      "All meals respect vegetarian and dairy-free dietary restrictions",
+      "Total daily nutrition supports muscle-building goal for a 78kg athlete"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete\n    ",
+    "scenario": "Testing with an early morning training schedule (5 AM workouts) requiring pre-dawn meal timing"
+  },
+  {
+    "prompt_inputs": {
+      "height": "178 cm",
+      "weight": "68 kg",
+      "goal": "Marathon training with maximum carbohydrate and calorie intake for endurance performance",
+      "restrictions": "None"
+    },
+    "solution_criteria": [
+      "Meal plan contains exactly 3 meals (breakfast, lunch, dinner) covering the full day",
+      "Total daily calories are sufficient for marathon training (approximately 3000-3500 kcal)",
+      "Carbohydrates comprise 55-65% of total calories to support endurance training",
+      "Plan is presented in compact format with clear meal descriptions and approximate nutritional values"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete\n    ",
+    "scenario": "Testing with a high-endurance athlete (marathon runner) requiring maximum calorie and carbohydrate intake"
+  },
+  {
+    "prompt_inputs": {
+      "height": "180",
+      "weight": "75",
+      "goal": "muscle gain",
+      "restrictions": "vegetarian, no access to oven or stove"
+    },
+    "solution_criteria": [
+      "All meals require no cooking or only microwave/hot water preparation",
+      "Meal plan meets protein requirements for muscle gain (~1.6-2.2g per kg body weight)",
+      "All meals are vegetarian-compliant",
+      "Plan is concise and covers breakfast, lunch, dinner, and 1-2 snacks for a single day"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete\n    ",
+    "scenario": "Testing with an athlete having minimal cooking time/access (college dorm, travel scenario)"
+  },
+  {
+    "prompt_inputs": {
+      "height": "180",
+      "weight": "82",
+      "goal": "fat loss while maintaining muscle mass",
+      "restrictions": "vegetarian, no shellfish"
+    },
+    "solution_criteria": [
+      "Meal plan spans exactly 1 day with 3-4 meals",
+      "Includes specific macronutrient targets aligned with cutting phase (high protein, moderate carbs, controlled fat)",
+      "All meals respect vegetarian and shellfish-free restrictions",
+      "Meals are practical and quick to prepare for an athlete"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete\n    ",
+    "scenario": "Testing with an athlete in a cutting phase (fat loss) with defined macronutrient ratios"
+  },
+  {
+    "prompt_inputs": {
+      "height": "168 cm",
+      "weight": "62 kg",
+      "goal": "Build lean muscle while maintaining endurance for competitive soccer",
+      "restrictions": "Vegetarian, lactose intolerant"
+    },
+    "solution_criteria": [
+      "Meal plan covers all 3 meals plus snacks for one full day",
+      "Includes iron-rich vegetarian sources (legumes, leafy greens, fortified cereals) and calcium alternatives (fortified plant milks, tofu, leafy greens)",
+      "Provides adequate protein intake (~1.6g per kg body weight) to support muscle building",
+      "Meals are concise and practical to prepare/consume for an athlete"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete\n    ",
+    "scenario": "Testing with a female athlete with specific iron and calcium requirements"
+  }
+]

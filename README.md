@@ -53,6 +53,18 @@ Therefore token counts are model-dependent.
 Observation on "Qwen/Qwen2-VL-7B-Instruct"
 This tokenizer splits CAPITALIZATION into CAPITAL + IZATION, struggles with some Unicode characters, and breaks numbers into individual digits/symbols.
 
+ocab length: 28996
+[CLS] English and CA ##PI ##TA ##L ##I ##Z ##AT ##ION [UNK] [UNK] show _ token ##s F ##als ##e None el ##if = = > = else : 
+
+UNK = Unknown token
+
+
+English  and  CAPITAL IZATION 
+ 🎵  � � � 
+ show _tokens  False  None  elif  ==  >=  else :  two  tabs :"      "  Three  tabs :  "         "
+ 1 2 . 0 * 5 0 = 6 0 0 
+ %                                                            
+
 02_embeddings.py
 - Coming soon
 
